@@ -5,6 +5,7 @@ import ErrorPage from "@/pages/ErrorPage.vue";
 import HomePage from "@/pages/HomePage.vue";
 import {computed} from "vue";
 import {useUserStore} from "@/stores/UserStorage.js";
+import RegisterPage from "@/pages/RegisterPage.vue";
 
 
 
@@ -23,6 +24,10 @@ const routes = [
         next();
       }
     }
+  },
+  {
+    path: "/register",
+    component: RegisterPage
   },
   {
     path: '/game',

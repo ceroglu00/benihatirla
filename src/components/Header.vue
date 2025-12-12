@@ -42,6 +42,8 @@
       <v-list-item>PRODUCTS</v-list-item>
       <v-list-item>ABOUT</v-list-item>
       <v-list-item v-if="!userStore.isLoggedIn" to="/login" class="bg-green">LOGIN</v-list-item>
+      <v-list-item v-if="!userStore.isLoggedIn" to="/register" class="bg-orange">REGISTER</v-list-item>
+
       <v-list-item @click="userStore.logout" v-else class="bg-red">LOGOUT</v-list-item>
     </v-list>
   </v-navigation-drawer>
